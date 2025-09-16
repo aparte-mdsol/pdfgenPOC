@@ -1,0 +1,4 @@
+mauth-client
+requests
+playwright
+python-dotenv
